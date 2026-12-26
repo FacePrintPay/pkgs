@@ -1,36 +1,13 @@
-# pkgsTitle: Refactor user authentication module for improved security and efficiency
+# pkgs
 
-Description:
-This commit refactors the user authentication module to enhance both security and performance. The following changes have been made:
+pkgs — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 0 verified DB capabilities and 15 tracked modules with RPA + NLP build automation.
 
-1. **Password Hashing**:
-   - Migrated from MD5 to bcrypt for password hashing, providing a more secure mechanism against brute-force attacks.
-   - Implemented a password salting mechanism to further enhance security.
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
 
-2. **Token-Based Authentication**:
-   - Introduced JWT (JSON Web Tokens) for session management, replacing the previous cookie-based authentication system.
-   - Added token expiration and refresh mechanisms for better control over user sessions.
-
-3. **Code Optimization**:
-   - Removed redundant methods in the authentication service, resulting in a cleaner and more maintainable codebase.
-   - Improved error handling to provide more informative feedback to users and administrators.
-
-4. **Testing**:
-   - Updated unit tests to cover the new authentication methods.
-   - Added integration tests to ensure seamless functionality across the login, registration, and logout flows.
-
-5. **Documentation**:
-   - Updated the README file to reflect the changes in the authentication process.
-   - Added inline comments to the code for better developer understanding.
-
-These changes address security vulnerabilities identified in issue #123 and align the authentication module with industry best practices. Performance benchmarks indicate a 20% improvement in login and registration response times.
-
-Future Work:
-- Implement multi-factor authentication (MFA) to further enhance user account security.
-- Evaluate additional encryption mechanisms for sensitive user data.
-
-Reviewed by: [Team Member Name]
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md
-
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## Entrypoints
+- `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
